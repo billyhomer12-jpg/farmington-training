@@ -59,7 +59,7 @@ function run(){
    setTimeout(function(){if(xp.parentNode){xp.classList.remove('on');try{sessionStorage.setItem('xmaspop:'+pg,'1')}catch(e){}setTimeout(function(){xp.remove()},350)}},12500);}}
   else{var ORNS={programs:1,coaches:STAR,locations:GIFT,reviews:SNOWMAN,waiver:1,'membership-terms':GIFT,privacy:STAR,my:SNOWMAN};
    if(ORNS[pg]){var o=document.createElement('div');o.className='xorn';o.setAttribute('aria-hidden','true');o.innerHTML=ORNS[pg]===1?TREE:ORNS[pg];document.body.appendChild(o);}}
-  if(pg==='index'&&!RM){var sn=document.createElement('div');sn.className='xsnow';sn.setAttribute('aria-hidden','true');var sh='';for(var f=0;f<24;f++){var sz=(3+Math.random()*4).toFixed(0);sh+='<i style="left:'+(Math.random()*100).toFixed(1)+'%;width:'+sz+'px;height:'+sz+'px;animation-duration:'+(7+Math.random()*7).toFixed(1)+'s;animation-delay:-'+(Math.random()*10).toFixed(1)+'s"></i>';}sn.innerHTML=sh;document.body.appendChild(sn);}
+  if(!RM){var sn=document.createElement('div');sn.className='xsnow';sn.setAttribute('aria-hidden','true');var sh='';for(var f=0;f<24;f++){var sz=(3+Math.random()*4).toFixed(0);sh+='<i style="left:'+(Math.random()*100).toFixed(1)+'%;width:'+sz+'px;height:'+sz+'px;animation-duration:'+(7+Math.random()*7).toFixed(1)+'s;animation-delay:-'+(Math.random()*10).toFixed(1)+'s"></i>';}sn.innerHTML=sh;document.body.appendChild(sn);}
  }catch(e){}}
  if(sf.includes('pricing_badge'))document.querySelectorAll('article.price[data-package]:not([data-tier])').forEach(c=>{if(c.closest('#memberships')||c.querySelector('.deal-badge'))return;
   // Explicit data-package only (never heading text). "group" = the homepage "Book my own group" card (groups of 2-4).
