@@ -338,7 +338,7 @@ body.qb-on .scrollhint.up{bottom:calc(133px + env(safe-area-inset-bottom))}
 body.qb-on .scrollhint.dn.gone~.scrollhint.up{bottom:calc(81px + env(safe-area-inset-bottom))}}
 /* PRICING-TABS: 1-on-1 / Groups / Monthly (pricing.html). No-JS: all panels visible. */
 .ptabs{display:none}.ph{text-align:center;margin:32px 0 16px}
-.js-ptabs .ptabs{position:sticky;top:49px;z-index:5;display:flex;justify-content:center;padding:12px 0 16px;background:linear-gradient(var(--bg2) 80%,transparent)}
+.js-ptabs .ptabs{position:static;z-index:5;display:flex;justify-content:center;padding:12px 0 16px;background:linear-gradient(var(--bg2) 80%,transparent)}
 .js-ptabs .ph{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .seg{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;padding:3px;border-radius:980px;background:rgba(118,118,128,.12);min-width:300px}
 .seg [role=tab]{position:relative;z-index:1;min-height:44px;padding:0 18px;border:0;background:none;font:600 .9375rem/1 var(--font);color:#1d1d1f;border-radius:980px;cursor:pointer;-webkit-tap-highlight-color:transparent}
