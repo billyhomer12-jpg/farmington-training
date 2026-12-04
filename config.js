@@ -54,6 +54,20 @@ window.SITE.PRELAUNCH_AT = "2026-10-16T14:30:00-06:00";
 // Shown only when status is approved/live AND start_at <= now < end_at (America/Denver offsets). At most one shows (first match).
 // Test only: ?deal_preview=<id> forces one deal; ?deal_now=2026-11-19 (or a full ISO time) fakes the clock. Both add noindex + a Preview tag.
 window.SITE.deals = [
+  { id: "holiday-special-2026", status: "approved", offer_type: "percent_off", percent: 20,
+    headline: "Holiday Special", offer_detail: "20% off",
+    banner_text: "Holiday Special: 20% off every training package",
+    banner_detail: "20% off every training package \u00b7 ends Jan 2",
+    banner_short: "20% off everything",
+    eligible_packages: ["single", "1on1", "open_group", "group2", "group3", "group4"],
+    cta_label: "See prices", cta_url: "pricing.html",
+    summary_line: "20% off for our Holiday Special.",
+    fine_print: "Holiday Special: 20% off all session packages. Ends Sat Jan 2 at 11:59 PM MT.",
+    membership_fine_print: "Holiday Special: 20% off your first month. Ends Sat Jan 2 at 11:59 PM MT.",
+    faq_q: "How does the Holiday Special work?",
+    surfaces: ["home_banner", "pricing_badge", "book_page"],
+    promo_code: null, countdown: false, spots_left: null,
+    start_at: "2026-12-04T08:00:00-07:00", end_at: "2027-01-02T23:59:59-07:00" },
   { id: "holiday-4pack-2026", status: "approved", offer_type: "value_add",
     headline: "Holiday 4-Pack Bonus", offer_detail: "+1 bonus session",
     banner_detail: "free 5th session with any 4-session package · ends Nov 30",
@@ -95,7 +109,7 @@ window.SITE.membershipCheckoutFn = "membership-checkout";
 // Server enforces the same cutoff: training.free_first_end() in supabase/2026-10-17-free-first.sql (keep in sync).
 window.SITE.FREE_FIRST_END = "2026-11-09T23:59:59-07:00";
 // The "7 days -> Grand Opening pricing" sentence only shows while the sale runs (never promises discounts after the sale end).
-window.SITE.SALE_END = "2026-11-15T17:50:00-07:00";
+window.SITE.SALE_END = "2027-01-02T23:59:59-07:00";
 window.SITE.HEARD_FROM = ["Facebook","Instagram","TikTok","Google","Friend/family","Flyer","Other"];
 // Clock: real time, or ?deal_now=YYYY-MM-DD / full ISO for testing (same fake clock as deals/countdown).
 window.siteNow=()=>{try{const n=new URLSearchParams(location.search).get('deal_now');if(n){const t=Date.parse(/^\d{4}-\d{2}-\d{2}$/.test(n)?n+'T12:00:00-07:00':n);if(!isNaN(t))return t}}catch(e){}return Date.now()};
